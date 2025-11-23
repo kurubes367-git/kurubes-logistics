@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/kurubes-logistics-officials/static/css/main.f260c2e4.css",
+    "main.js": "/kurubes-logistics-officials/static/js/main.ef53afe2.js",
+    "static/js/453.d7728edc.chunk.js": "/kurubes-logistics-officials/static/js/453.d7728edc.chunk.js",
+    "static/media/s5.png": "/kurubes-logistics-officials/static/media/s5.ce742e35d662e4b05e81.png",
+    "static/media/who.png": "/kurubes-logistics-officials/static/media/who.0d162f408977e7c238e0.png",
+    "static/media/choose.png": "/kurubes-logistics-officials/static/media/choose.e5f131592254d6119ce4.png",
+    "static/media/mission.png": "/kurubes-logistics-officials/static/media/mission.d8e77e04af2d7b85f027.png",
+    "static/media/s2.png": "/kurubes-logistics-officials/static/media/s2.21f075a6947ed39a246f.png",
+    "static/media/s7.png": "/kurubes-logistics-officials/static/media/s7.c24f4e1f19e6f07005b3.png",
+    "static/media/s6.png": "/kurubes-logistics-officials/static/media/s6.2afe2a5adbac74076acd.png",
+    "static/media/s1.png": "/kurubes-logistics-officials/static/media/s1.2c21d1b656ff9a583a3e.png",
+    "static/media/s4.png": "/kurubes-logistics-officials/static/media/s4.125e0a815c908d52efc2.png",
+    "static/media/s3.png": "/kurubes-logistics-officials/static/media/s3.def289d840a5345d738e.png",
+    "index.html": "/kurubes-logistics-officials/index.html",
+    "main.f260c2e4.css.map": "/kurubes-logistics-officials/static/css/main.f260c2e4.css.map",
+    "main.ef53afe2.js.map": "/kurubes-logistics-officials/static/js/main.ef53afe2.js.map",
+    "453.d7728edc.chunk.js.map": "/kurubes-logistics-officials/static/js/453.d7728edc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f260c2e4.css",
+    "static/js/main.ef53afe2.js"
+  ]
+}
